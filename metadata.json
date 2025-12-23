@@ -1,0 +1,7 @@
+{
+  "name": "Your Startup CA",
+  "description": "A premium, modern web presence for Your Startup CA, a Udaipur-based Chartered Accountancy firm specializing in startup growth and compliance.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
